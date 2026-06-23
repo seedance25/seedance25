@@ -6,7 +6,7 @@
 
 ---
 
-## What Is Seedance 2.5?
+## What Is [Seedance 2.5](https://seedance2-5.app)?
 
 Seedance 2.5 is ByteDance's latest AI video model, unveiled at the Volcano Engine
 **FORCE 2026** conference. It generates a full **30-second video in a single
