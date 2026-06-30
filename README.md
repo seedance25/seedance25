@@ -1,10 +1,3 @@
-# Seedance 2.5
-
-> **One prompt. A 30-second 4K film.**
-
-🌐 **Try it now:** [seedance2-5.app](https://seedance2-5.app)
-
----
 
 ## What Is [Seedance 2.5](https://seedance2-5.app)?
 
